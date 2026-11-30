@@ -125,7 +125,7 @@ DATABASE/
 | **Phase 2 Report** | Logical schema mapping, 1NF→BCNF proofs, and ISO/IEC 11179 Data Dictionary | [Project progress report Phase 2.docx](Project%20progress%20report%20Phase%202.docx) |
 | **Phase 2 Read-only Baseline** | SHA-256-locked Phase 2 baseline document for audit verification | [Phase2_DB_Project_RP2_BASELINE_READ_ONLY.docx](Healthcare_Clinic_Phase3_Phase4/01_Reference_and_Baseline/Phase2_DB_Project_RP2_BASELINE_READ_ONLY.docx) |
 | **Phase 3 Report** | DDL, triggers, views, indexes, `Q01–Q12`, test matrix & RBAC aligned with code | [Project progress report Phase 3.docx](Project%20progress%20report%20Phase%203.docx) |
-| **Presentation Slides / Demo Video** | `[Link to Presentation Slides (if applicable)]` · `[Link to Demo Video (if applicable)]` | — |
+| **Presentation Slides / Demo Video** |  [https://drive.google.com/file/d/1rtkLJYNNe6GJpPFjw86Yx_yEVfgx8ZhQ/view?usp=sharing] | — |
 
 ### Architecture, Diagrams & Governance
 
